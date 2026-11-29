@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tomás — Portfólio</title>
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+
+  <header class="topo">
+    <p class="assinatura">MUWSH</p>
+    <h1 class="titulo">PORTFÓLIO</h1>
+    <nav class="menu-mobile" aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#identidade">Identidade</a>
+      <a href="#polaroids">Polaroids</a>
+      <a href="#postais">Postais</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PROJETOS: cartas tocáveis; cada uma abre a ficha do projeto -->
+    <section id="projetos" class="bloco" aria-labelledby="t-projetos">
+      <h2 id="t-projetos" class="faixa">Projetos</h2>
+      <ul class="lista-projetos">
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/1tlgd_carta.webp" alt="" loading="lazy"><span>Revista tlgd</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/2sm_carta.webp" alt="" loading="lazy"><span>Super Mulheres ONG</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/3kitkat_carta.webp" alt="" loading="lazy"><span>KitKat Sublime</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/4reglette_carta.webp" alt="" loading="lazy"><span>Reglette Typeface</span></summary><div class="ficha-projeto"><p class="ficha-texto">Escola Superior de Propaganda e Marketing</p><p class="ficha-texto">Tomás Takabayashi e Antônio Stein · 2025-2</p><p>Inspirada no esporte de escalada, a Reglette tem sua forma baseada em vias reais de <em>bouldering</em>, rejeitando formas suaves.</p><p>Tive como objetivo criar uma fonte escalável, que trouxesse os ângulos e superfícies de pedras para cada letra.</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/5premio_carta.webp" alt="" loading="lazy"><span>Premiações ESPM</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/6dsglab_carta.webp" alt="" loading="lazy"><span>Identidade DSG LAB</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/7radar_carta.webp" alt="" loading="lazy"><span>Radar SP</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+        <li><details><summary><img src="../img/telas/elementos/cartas_menu/8mimoz_carta.webp" alt="" loading="lazy"><span>Mimoz</span></summary><div class="ficha-projeto"><p class="ficha-texto">[Cliente, integrantes e ano: em breve]</p><p>[Texto sobre o projeto: em breve]</p></div></details></li>
+      </ul>
+    </section>
+
+    <!-- SOBRE MIM: apresentação, contato, dossiê -->
+    <section id="sobre" class="bloco" aria-labelledby="t-sobre">
+      <h2 id="t-sobre" class="faixa">Mais sobre mim</h2>
+      <div class="papel">
+        <p>Olá, meu nome é Tomás Konda Takabayashi e sou estudante de design na ESPM, cursando o 6º semestre.</p>
+        <p>Trabalho com fotografia, UX/UI e design gráfico, e tenho interesse em modelagem 3D, cinema, motion, direção de arte e design de embalagens, produtos e jogos.</p>
+        <p>Atualmente, busco melhorar minhas habilidades e conhecimentos nessas áreas de interesse e explorar melhor como funciona o mercado de trabalho em volta delas.</p>
+        <p class="apps" aria-label="Aplicativos que sei usar">Illustrator · InDesign · Photoshop · After Effects · Figma · Blender</p>
+        <a class="botao-links" href="https://linktr.ee/tk.takabayashi" target="_blank" rel="noopener">Minhas redes sociais</a>
+      </div>
+
+      <div class="papel dossie">
+        <h3 class="faixa-pequena">Informações</h3>
+        <dl>
+          <div><dt>Nome</dt><dd>Tomás Konda Takabayashi</dd></div>
+          <div><dt>Nacionalidade</dt><dd>Brasileiro</dd></div>
+          <div><dt>Aniversário</dt><dd>02/10</dd></div>
+          <div><dt>MBTI</dt><dd>ISTJ</dd></div>
+          <div><dt>Áreas</dt><dd>Design e Fotografia</dd></div>
+          <div><dt>Contato</dt><dd>contato.tktaka@gmail.com</dd></div>
+        </dl>
+      </div>
+
+      <form class="papel formulario" id="formulario-contato">
+        <p class="chamado">Tem alguma ideia de projeto? Entre em contato comigo por aqui ou me mande um email :)</p>
+        <label>Nome <input type="text" name="nome" required autocomplete="name"></label>
+        <label>Assunto <input type="text" name="assunto" required></label>
+        <label>Mensagem <textarea name="mensagem" rows="5" required></textarea></label>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- IDENTIDADE VISUAL -->
+    <section id="identidade" class="bloco" aria-labelledby="t-identidade">
+      <h2 id="t-identidade" class="faixa">Identidade visual</h2>
+      <img class="tela-inteira" src="../img/telas/carimbo.webp" alt="Identidade visual do tk.taka: carimbo, logotipo e aplicações" loading="lazy">
+    </section>
+
+    <!-- POLAROIDS -->
+    <section id="polaroids" class="bloco" aria-labelledby="t-polaroids">
+      <h2 id="t-polaroids" class="faixa">Polaroids</h2>
+      <div class="grade" data-grade="polaroids"></div>
+    </section>
+
+    <!-- POSTAIS -->
+    <section id="postais" class="bloco" aria-labelledby="t-postais">
+      <h2 id="t-postais" class="faixa">Postais</h2>
+      <div class="grade postais" data-grade="postais"></div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Tomás Konda Takabayashi · tk.taka</p>
+  </footer>
+
+  <script>
+    // Galerias de polaroids e postais, mesmos arquivos do desktop
+    const grades = {
+      polaroids: Array.from({ length: 25 }, (_, i) => `../img/telas/elementos/polaroids/polaroid-${String(i + 1).padStart(2, '0')}.webp`),
+      postais: Array.from({ length: 24 }, (_, i) => `../img/telas/elementos/postais/postal-${String(i + 1).padStart(2, '0')}.webp`)
+    };
+    Object.entries(grades).forEach(([nome, lista]) => {
+      const el = document.querySelector(`[data-grade="${nome}"]`);
+      lista.forEach(src => {
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = '';
+        img.loading = 'lazy';
+        el.appendChild(img);
+      });
+    });
+  </script>
+</body>
+</html>

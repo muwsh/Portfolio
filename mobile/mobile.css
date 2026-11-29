@@ -1,0 +1,67 @@
+@font-face { font-family: "Poppins"; font-weight: 400; font-style: normal; font-display: swap; src: url(../fonts/Poppins-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Carrois Gothic SC"; font-weight: 400; font-style: normal; font-display: swap; src: url(../fonts/CarroisGothicSC-Regular.ttf) format("truetype"); }
+
+:root {
+  --azul: #5b7c9b;
+  --papel: #f7efe4;
+  --tinta: #222;
+  --marrom: #d9bf8c;
+  --fonte-titulo: "Carrois Gothic SC", "Courier New", monospace;
+  --fonte-texto: "Poppins", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; }
+body { background: var(--azul); color: var(--tinta); font-family: var(--fonte-texto); font-size: 16px; line-height: 1.5; }
+img { max-width: 100%; display: block; }
+
+/* Topo */
+.topo { padding: 28px 16px 16px; color: var(--papel); text-align: center; }
+.assinatura { margin: 0; font-family: var(--fonte-titulo); letter-spacing: 0.2em; font-size: 14px; }
+.titulo { margin: 4px 0 14px; font-family: var(--fonte-titulo); font-weight: 400; font-size: 40px; letter-spacing: 0.04em; }
+.menu-mobile { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; }
+.menu-mobile a { color: var(--papel); text-decoration: none; font-family: var(--fonte-titulo); font-size: 18px; padding: 6px 2px; border-bottom: 1px solid rgba(247, 239, 228, 0.5); }
+
+main { padding: 0 16px 24px; }
+
+/* Faixas de título */
+.faixa { display: block; margin: 0 0 14px; padding: 10px 14px; background: #222; color: #fff; font-family: var(--fonte-titulo); font-weight: 400; font-size: 22px; text-align: center; text-transform: uppercase; letter-spacing: 0.08em; }
+.faixa-pequena { margin: 0 0 10px; font-family: var(--fonte-titulo); font-weight: 400; font-size: 20px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+.bloco { margin: 0 0 32px; }
+.papel { background: var(--papel); padding: 18px 16px; margin: 0 0 14px; }
+.papel p { margin: 0 0 12px; }
+
+/* Projetos */
+.lista-projetos { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.lista-projetos details { background: var(--papel); }
+.lista-projetos summary { display: flex; align-items: center; gap: 12px; padding: 10px; cursor: pointer; list-style: none; }
+.lista-projetos summary::-webkit-details-marker { display: none; }
+.lista-projetos summary img { width: 84px; height: auto; flex: 0 0 auto; }
+.lista-projetos summary span { font-family: var(--fonte-titulo); font-size: 20px; }
+.ficha-projeto { padding: 4px 16px 16px; }
+.ficha-texto { font-size: 14px; color: #555; }
+
+/* Sobre mim */
+.apps { font-size: 14px; color: #444; }
+.botao-links { display: inline-block; margin-top: 6px; padding: 10px 16px; background: #222; color: #fff; text-decoration: none; font-family: var(--fonte-titulo); text-transform: uppercase; letter-spacing: 0.06em; font-size: 15px; }
+.dossie dl { margin: 0; }
+.dossie dl > div { padding: 8px 0; border-bottom: 1px solid rgba(34, 34, 34, 0.25); }
+.dossie dt { font-family: var(--fonte-titulo); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
+.dossie dd { margin: 2px 0 0; font-size: 15px; }
+.formulario label { display: block; margin: 0 0 12px; font-size: 14px; }
+.formulario input, .formulario textarea { display: block; width: 100%; margin-top: 4px; padding: 10px; font: inherit; border: 1px solid #c9bfae; background: #fff; border-radius: 0; }
+.formulario textarea { resize: vertical; }
+.formulario button { width: 100%; padding: 12px; background: #222; color: #fff; border: 0; font-family: var(--fonte-titulo); font-size: 16px; text-transform: uppercase; letter-spacing: 0.08em; cursor: pointer; }
+.chamado { font-size: 16px; }
+
+/* Identidade */
+.tela-inteira { width: 100%; height: auto; }
+
+/* Galerias */
+.grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grade img { width: 100%; height: auto; background: var(--papel); padding: 6px; }
+.grade.postais img { padding: 4px; }
+
+.rodape { padding: 18px 16px 28px; text-align: center; color: var(--papel); font-size: 13px; }
+.rodape p { margin: 0; }
