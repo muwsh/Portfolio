@@ -392,7 +392,7 @@ body.menu-visivel .menu-botao { opacity: 1; pointer-events: auto; }
 .menu-botao.aberto span:nth-child(2) { transform: scaleX(0); transition-duration: 320ms; }
 .menu-botao.aberto span:nth-child(3) { transform: translateY(-15px) rotate(-45deg); }
 .menu-botao > span { display: block; width: 50px; height: 8px; background: var(--tinta); border-radius: 6px; }
-.ver-todos { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); background: none; border: 0; font: inherit; font-size: 36px; cursor: pointer; padding: 8px 16px; }
+.ver-todos { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); background: none; border: 0; font: inherit; font-size: 18px; cursor: pointer; padding: 8px 16px; }
 .gaveta {
   position: fixed; top: 0; left: 0; bottom: 0;
   width: min(calc(100vh * 672 / 2256), 85vw);
@@ -414,9 +414,9 @@ body.menu-visivel .menu-botao { opacity: 1; pointer-events: auto; }
 .gaveta.aberta li:nth-child(3) { transition-delay: 240ms; }
 .gaveta.aberta li:nth-child(4) { transition-delay: 300ms; }
 .gaveta.aberta li:nth-child(5) { transition-delay: 360ms; }
-.gaveta-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-size: 40px; }
+.gaveta-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-size: 20px; }
 .gaveta ul { list-style: none; margin: 0; padding: 0; }
-.gaveta li button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--tinta); font: inherit; font-size: 36px; padding: 14px 4px; cursor: pointer; }
+.gaveta li button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--tinta); font: inherit; font-size: 18px; padding: 14px 4px; cursor: pointer; }
 .gaveta li button:hover, .gaveta li button:focus-visible { background: #fff; }
 
 /* Página de cada projeto (conteúdo em branco por enquanto) */
