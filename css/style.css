@@ -864,6 +864,7 @@ html body #sobre .sobre-metade .sobre-redes .sobre-qr:focus-visible { outline: 2
 /* Menu da mesa: sem os símbolos ao lado dos itens; textos na mesma fonte máquina de escrever das fichas */
 #gaveta .icone-item { display: none !important; }
 #gaveta, #gaveta .gaveta-topo, #gaveta li button { font-family: var(--fonte-menu); }
+#gaveta, #gaveta .gaveta-topo, #gaveta li button, .ver-todos { text-transform: lowercase; }
 
 /* Álbum de postais: a folha que vira não pode criar barra de rolagem */
 html body #postais { overflow: hidden; }
