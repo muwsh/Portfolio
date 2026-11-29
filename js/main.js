@@ -203,7 +203,7 @@ window.addEventListener('popstate', () => mostrarTela(location.hash.slice(1) || 
 
 // Lista de projetos (placeholders até os textos e imagens existirem)
 const projetos = [
-  'Revista tlgd', 'Super Mulheres ONG',
+  'Revista tlgd', 'Super Mulheres',
   'KitKat Sublime', 'Reglette Typeface', 'Premiações ESPM',
   'Identidade DSG LAB', 'Radar SP', 'Mimoz'
 ];
