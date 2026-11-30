@@ -881,9 +881,9 @@ html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k))
 /* Hover com nome: aparece abaixo da carta (destaques) e do objeto da mesa, na fonte do menu */
 #destaques .carta-destaque .nome, #mesa .objeto .nome-objeto {
   color: var(--tinta);
-  position: absolute; left: 50%; top: calc(100% + 6 * var(--k)); transform: translateX(-50%);
+  position: absolute; left: 50%; top: calc(100% - 12 * var(--k)); transform: translateX(-50%);
   width: auto; height: auto; overflow: visible; clip: auto; white-space: nowrap;
-  font-family: var(--fonte-menu); font-size: calc(18 * var(--k)); font-weight: 400; text-transform: lowercase;
+  font-family: var(--fonte-menu); font-size: calc(21 * var(--k)); font-weight: 400; text-transform: lowercase;
   color: var(--tinta); background: var(--papel, #f6efe4); padding: calc(3 * var(--k)) calc(10 * var(--k));
   opacity: 0; pointer-events: none; transition: opacity 200ms ease;
 }
