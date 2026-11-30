@@ -810,8 +810,8 @@ html body #sobre .sobre-dossie h2.faixa { color: #fff !important; text-transform
 #sobre .sobre-contato :is(input, textarea):focus-visible { outline: none; }
 #sobre .sobre-contato button{position:absolute;left:calc(50% + (877 - 961) * var(--k));top:calc(50% + (853 - 540) * var(--k));width:calc(50 * var(--k));height:calc(22 * var(--k));aspect-ratio:auto;margin:0;--r:0deg;transform:rotate(0deg);padding:0;}
 #sobre .faixa-info{position:absolute;left:calc(50% + (1033.5 - 961) * var(--k));top:calc(50% + (181 - 540) * var(--k));width:calc(495 * var(--k));height:calc(62 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
-#sobre .faixa-aparencia{position:absolute;left:calc(50% + (1022.5 - 961) * var(--k));top:calc(50% + (504 - 540) * var(--k));width:calc(495 * var(--k));height:calc(66 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
-#sobre .lista-info{position:absolute;left:calc(50% + (1025.5 - 961) * var(--k));top:calc(50% + (270 - 540) * var(--k));width:calc(305 * var(--k));height:calc(190 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
+#sobre .faixa-aparencia{position:absolute;left:calc(50% + (1015 - 961) * var(--k));top:calc(50% + (555 - 540) * var(--k));width:calc(495 * var(--k));height:calc(66 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
+#sobre .lista-info{position:absolute;left:calc(50% + (1025.5 - 961) * var(--k));top:calc(50% + (270 - 540) * var(--k));width:calc(262 * var(--k));height:calc(190 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
 #sobre .foto-campo{position:absolute;left:calc(50% + (1337 - 961) * var(--k));top:calc(50% + (265 - 540) * var(--k));width:calc(190 * var(--k));height:calc(230 * var(--k));aspect-ratio:auto;margin:0;--r:2deg;transform:rotate(2deg);}
 
 /* Barra de rolagem visual da sequência inicial (lousa até a mesa). A nativa fica escondida; a roda, o toque e o teclado continuam rolando */
@@ -876,4 +876,4 @@ html body #postais { overflow: hidden; }
 html body #sobre .sobre-chamado-contato { font-family: "Poppins", system-ui, sans-serif !important; font-weight: 400 !important; font-size: calc(15.5 * var(--k)) !important; line-height: calc(17 * var(--k)) !important; white-space: nowrap; margin: calc(10.5 * var(--k)) 0 0 calc(6.5 * var(--k)) !important; }
 
 /* Dossiê: texto invisível levemente menor e 6px acima, alinhado às linhas do fundo */
-html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k)) !important; position: relative; top: calc(-6 * var(--k)); }
+html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k)) !important; position: relative; top: calc(-8 * var(--k)); }
