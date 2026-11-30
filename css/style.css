@@ -414,7 +414,7 @@ body.menu-visivel .menu-botao { opacity: 1; pointer-events: auto; }
 .gaveta.aberta li:nth-child(3) { transition-delay: 240ms; }
 .gaveta.aberta li:nth-child(4) { transition-delay: 300ms; }
 .gaveta.aberta li:nth-child(5) { transition-delay: 360ms; }
-.gaveta-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-size: 20px; }
+.gaveta-topo { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; margin-bottom: 16px; font-size: 24px; }
 .gaveta ul { list-style: none; margin: 0; padding: 0; }
 .gaveta li button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--tinta); font: inherit; font-size: 18px; padding: 14px 4px; cursor: pointer; }
 .gaveta li button:hover, .gaveta li button:focus-visible { background: #fff; }
@@ -810,8 +810,8 @@ html body #sobre .sobre-dossie h2.faixa { color: #fff !important; text-transform
 #sobre .sobre-contato :is(input, textarea):focus-visible { outline: none; }
 #sobre .sobre-contato button{position:absolute;left:calc(50% + (877 - 961) * var(--k));top:calc(50% + (853 - 540) * var(--k));width:calc(50 * var(--k));height:calc(22 * var(--k));aspect-ratio:auto;margin:0;--r:0deg;transform:rotate(0deg);padding:0;}
 #sobre .faixa-info{position:absolute;left:calc(50% + (1033.5 - 961) * var(--k));top:calc(50% + (181 - 540) * var(--k));width:calc(495 * var(--k));height:calc(62 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
-#sobre .faixa-aparencia{position:absolute;left:calc(50% + (1022.5 - 961) * var(--k));top:calc(50% + (504 - 540) * var(--k));width:calc(495 * var(--k));height:calc(66 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
-#sobre .lista-info{position:absolute;left:calc(50% + (1025.5 - 961) * var(--k));top:calc(50% + (270 - 540) * var(--k));width:calc(305 * var(--k));height:calc(190 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
+#sobre .faixa-aparencia{position:absolute;left:calc(50% + (1015 - 961) * var(--k));top:calc(50% + (555 - 540) * var(--k));width:calc(495 * var(--k));height:calc(66 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
+#sobre .lista-info{position:absolute;left:calc(50% + (1025.5 - 961) * var(--k));top:calc(50% + (270 - 540) * var(--k));width:calc(262 * var(--k));height:calc(190 * var(--k));aspect-ratio:auto;margin:0;--r:1.5deg;transform:rotate(1.5deg);}
 #sobre .foto-campo{position:absolute;left:calc(50% + (1337 - 961) * var(--k));top:calc(50% + (265 - 540) * var(--k));width:calc(190 * var(--k));height:calc(230 * var(--k));aspect-ratio:auto;margin:0;--r:2deg;transform:rotate(2deg);}
 
 /* Barra de rolagem visual da sequência inicial (lousa até a mesa). A nativa fica escondida; a roda, o toque e o teclado continuam rolando */
@@ -853,10 +853,10 @@ html body #sobre .sobre-metade .sobre-redes .sobre-qr:focus-visible { outline: 2
 
 
 /* Lombada do álbum de postais: recorte do fundo, por cima das páginas, mas por baixo da folha que vira */
-#postais::after { content: ""; position: absolute; left: calc(50% + (930 - 961) * var(--k)); top: calc(50% + (233 - 540) * var(--k)); width: calc(19 * var(--k)); height: calc(614 * var(--k)); background: url(../img/telas/elementos/postais_extra/lombada.webp) center / 100% 100% no-repeat; z-index: 4; pointer-events: none; }
+#postais::after { content: ""; position: absolute; left: calc(50% + (938 - 961) * var(--k)); top: calc(50% + (234 - 540) * var(--k)); width: calc(4 * var(--k)); height: calc(612 * var(--k)); background: #cecece; z-index: 9; pointer-events: none; }
 #postais .espelho-postal::after { display: none !important; }
 /* Lombada durante a virada: a folha passa por baixo, mas a faixa continua aparecendo por cima com transparência */
-#postais .virada-lombada { display: block !important; position: absolute; top: calc(233 * var(--k)); height: calc(614 * var(--k)); left: calc(50% + (930 - 961) * var(--k)); width: calc(19 * var(--k)); transform: none; background: url(../img/telas/elementos/postais_extra/lombada.webp) center / 100% 100% no-repeat; opacity: 0.85; z-index: 7; pointer-events: none; }
+#postais .virada-lombada { display: none !important; }
 
 /* Símbolos do canto superior direito das telas: removidos */
 .simbolo-tela { display: none !important; }
@@ -874,3 +874,6 @@ html body #postais { overflow: hidden; }
 
 /* Frase do chamado: invisível, mas copiável, sobre a frase já desenhada no fundo */
 html body #sobre .sobre-chamado-contato { font-family: "Poppins", system-ui, sans-serif !important; font-weight: 400 !important; font-size: calc(15.5 * var(--k)) !important; line-height: calc(17 * var(--k)) !important; white-space: nowrap; margin: calc(10.5 * var(--k)) 0 0 calc(6.5 * var(--k)) !important; }
+
+/* Dossiê: texto invisível levemente menor e 6px acima, alinhado às linhas do fundo */
+html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k)) !important; position: relative; top: calc(-8 * var(--k)); }
