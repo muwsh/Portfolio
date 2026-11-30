@@ -27,7 +27,7 @@ body { background: var(--cortica); color: var(--tinta); font-family: var(--fonte
 .vm-main { padding: 0 0 24px; }
 
 /* Lousa na vertical */
-.m-lousa { position: relative; min-height: 640px; margin: 12px 16px 28px; background: #c79a6c; padding: 24px 0; }
+.m-lousa { position: relative; min-height: 820px; margin: 12px 16px 28px; background: #c79a6c; padding: 24px 0; }
 .m-papel { position: relative; margin: 0 auto; width: 88%; padding: 28px 16px; background: var(--papel); text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.25); }
 .m-assinatura-papel { margin: 0 0 6px; font-family: var(--fonte-titulo); font-size: 14px; letter-spacing: 0.2em; }
 .m-titulo { margin: 0; font-family: var(--fonte-titulo); font-weight: 400; font-size: 40px; letter-spacing: 0.04em; }
@@ -35,12 +35,12 @@ body { background: var(--cortica); color: var(--tinta); font-family: var(--fonte
 .m-peca img { width: 100%; height: auto; }
 .m-postit-1 { width: 42%; left: 6%; top: 300px; transform: rotate(-4deg); }
 .m-postit-2 { width: 42%; right: 6%; top: 330px; transform: rotate(3deg); }
-.m-polaroid { width: 40%; left: 30%; top: 480px; transform: rotate(-2deg); }
-.m-adesivo-1 { width: 26%; left: 8%; top: 520px; }
-.m-adesivo-2 { width: 26%; right: 8%; top: 560px; }
+.m-polaroid { width: 36%; left: 32%; top: 470px; transform: rotate(-2deg); }
+.m-adesivo-1 { width: 24%; left: 8%; top: 600px; }
+.m-adesivo-2 { width: 24%; right: 8%; top: 640px; }
 .m-tachinha-1 { width: 10%; left: 16%; top: 286px; }
 .m-tachinha-2 { width: 10%; right: 16%; top: 316px; }
-.m-tachinha-3 { width: 10%; left: 50%; top: 470px; }
+.m-tachinha-3 { width: 10%; left: 50%; top: 460px; }
 
 /* Faixas de título */
 .faixa { display: block; margin: 0 16px 14px; padding: 10px 14px; background: #222; color: #fff; font-family: var(--fonte-titulo); font-weight: 400; font-size: 22px; text-align: center; text-transform: uppercase; letter-spacing: 0.08em; }
