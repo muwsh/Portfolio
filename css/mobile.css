@@ -1,0 +1,95 @@
+/* Versão mobile: só vale em telas até 760px. Esconde o palco do desktop e mostra a coluna. */
+body > :not(.versao-mobile):not(.ampliada):not(script) { display: none !important; }
+html, body { overflow: auto !important; height: auto !important; }
+.versao-mobile { display: block !important; }
+.ampliada:not([hidden]) { display: flex !important; }
+.versao-mobile { font-family: var(--fonte-texto, "Poppins", system-ui, sans-serif); }
+
+:root {
+  --azul: #5b7c9b;
+  --papel: #f7efe4;
+  --tinta: #222;
+  --cortica: #d9b48a;
+  --fonte-titulo: "Carrois Gothic SC", "Courier New", monospace;
+  --fonte-texto: "Poppins", system-ui, sans-serif;
+}
+body { background: var(--cortica); color: var(--tinta); font-family: var(--fonte-texto); font-size: 16px; line-height: 1.5; margin: 0; }
+.versao-mobile * { box-sizing: border-box; }
+.versao-mobile img { max-width: 100%; display: block; }
+.visualmente-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Topo e menu: texto normal, minúsculo, na fonte do menu */
+.m-topo { padding: 16px 16px 8px; background: var(--azul); color: var(--papel); text-align: center; }
+.m-assinatura { margin: 0; font-family: var(--fonte-titulo); font-size: 14px; letter-spacing: 0.2em; }
+.m-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin-top: 8px; }
+.m-menu a { color: var(--papel); text-decoration: none; font-family: var(--fonte-titulo); font-size: 16px; text-transform: lowercase; }
+
+.vm-main { padding: 0 0 24px; }
+
+/* Lousa na vertical */
+.m-lousa { position: relative; min-height: 820px; margin: 12px 16px 28px; background: #c79a6c; padding: 24px 0; }
+.m-papel { position: relative; margin: 0 auto; width: 88%; padding: 28px 16px; background: var(--papel); text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.25); }
+.m-assinatura-papel { margin: 0 0 6px; font-family: var(--fonte-titulo); font-size: 14px; letter-spacing: 0.2em; }
+.m-titulo { margin: 0; font-family: var(--fonte-titulo); font-weight: 400; font-size: 40px; letter-spacing: 0.04em; }
+.m-peca { position: absolute; }
+.m-peca img { width: 100%; height: auto; }
+.m-postit-1 { width: 42%; left: 6%; top: 300px; transform: rotate(-4deg); }
+.m-postit-2 { width: 42%; right: 6%; top: 330px; transform: rotate(3deg); }
+.m-polaroid { width: 36%; left: 32%; top: 470px; transform: rotate(-2deg); }
+.m-adesivo-1 { width: 24%; left: 8%; top: 600px; }
+.m-adesivo-2 { width: 24%; right: 8%; top: 640px; }
+.m-tachinha-1 { width: 10%; left: 16%; top: 286px; }
+.m-tachinha-2 { width: 10%; right: 16%; top: 316px; }
+.m-tachinha-3 { width: 10%; left: 50%; top: 460px; }
+
+/* Faixas de título */
+.faixa { display: block; margin: 0 16px 14px; padding: 10px 14px; background: #222; color: #fff; font-family: var(--fonte-titulo); font-weight: 400; font-size: 22px; text-align: center; text-transform: uppercase; letter-spacing: 0.08em; }
+.faixa-pequena { margin: 0 0 10px; font-family: var(--fonte-titulo); font-weight: 400; font-size: 20px; text-transform: uppercase; letter-spacing: 0.06em; }
+.bloco { margin: 0 0 32px; }
+.papel { background: var(--papel); padding: 18px 16px; margin: 0 16px 14px; }
+.papel p { margin: 0 0 12px; }
+
+/* Projetos: uma coluna, legenda sempre abaixo */
+.lista-coluna { display: grid; grid-template-columns: 1fr; gap: 14px; padding: 0 16px; }
+.item-projeto { background: var(--papel); }
+.item-projeto summary { display: block; list-style: none; cursor: pointer; padding: 10px; }
+.item-projeto summary::-webkit-details-marker { display: none; }
+.item-projeto summary img { width: 100%; height: auto; }
+.legenda { display: block; margin-top: 6px; font-family: var(--fonte-titulo); font-size: 18px; text-transform: lowercase; text-align: center; }
+.ficha-projeto { padding: 4px 16px 16px; font-size: 14px; color: #444; }
+.ficha-texto { color: #555; }
+.ver-todos-m { margin: 14px 16px 0; }
+.ver-todos-m > summary { display: block; text-align: center; font-family: var(--fonte-titulo); font-size: 18px; text-transform: lowercase; text-decoration: underline; cursor: pointer; padding: 10px; list-style: none; }
+.ver-todos-m > summary::-webkit-details-marker { display: none; }
+.ver-todos-m .lista-coluna { padding: 14px 0 0; }
+
+/* Mesa na vertical, com nome pequeno abaixo de cada objeto */
+.m-mesa { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 12px; padding: 0 16px; }
+.m-objeto { display: block; text-align: center; color: var(--tinta); text-decoration: none; }
+.m-objeto img { width: 100%; height: auto; }
+.m-nome { display: block; margin-top: 4px; font-family: var(--fonte-titulo); font-size: 14px; text-transform: lowercase; }
+
+/* Sobre mim */
+.dossie dl { margin: 0; }
+.dossie dl > div { padding: 8px 0; border-bottom: 1px solid rgba(34, 34, 34, 0.25); }
+.dossie dt { font-family: var(--fonte-titulo); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
+.dossie dd { margin: 2px 0 0; font-size: 15px; }
+.apps { font-size: 14px; color: #444; }
+.botao-links { display: inline-block; margin-top: 6px; padding: 10px 16px; background: #222; color: #fff; text-decoration: none; font-family: var(--fonte-titulo); text-transform: uppercase; letter-spacing: 0.06em; font-size: 15px; }
+.formulario label { display: block; margin: 0 0 12px; font-size: 14px; }
+.formulario input, .formulario textarea { display: block; width: 100%; margin-top: 4px; padding: 10px; font: inherit; border: 1px solid #c9bfae; background: #fff; border-radius: 0; }
+.formulario textarea { resize: vertical; }
+.formulario button { width: 100%; padding: 12px; background: #222; color: #fff; border: 0; font-family: var(--fonte-titulo); font-size: 16px; text-transform: uppercase; letter-spacing: 0.08em; cursor: pointer; }
+.chamado { font-size: 16px; }
+
+/* Identidade */
+.tela-inteira { width: 100%; height: auto; padding: 0 16px; }
+
+/* Galerias */
+.grade { display: grid; gap: 10px; padding: 0 16px; }
+.grade.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grade.dois { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grade img { width: 100%; height: auto; background: var(--papel); padding: 4px; cursor: zoom-in; }
+
+.rodape { padding: 18px 16px 28px; text-align: center; color: var(--papel); font-size: 13px; background: var(--azul); }
+.rodape p { margin: 0; }
