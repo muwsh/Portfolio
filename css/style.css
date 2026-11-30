@@ -663,7 +663,7 @@ body.menu-visivel .menu-botao { opacity: 1; pointer-events: auto; }
   --k: calc(100cqw / 1920);
 }
 :is(#cartas, #carimbo, #polaroids, #postais) .voltar { position: absolute; top: 14px; left: 16px; z-index: 5; }
-:is(#lousa, #destaques, #mesa, #sobre) :is(h1, h2, p, span, em, li, label, button, time, b):not(.voltar *):not(.ver-todos) { color: transparent !important; text-shadow: none !important; }
+:is(#lousa, #destaques, #mesa, #sobre) :is(h1, h2, p, span, em, li, label, button, time, b):not(.voltar *):not(.ver-todos):not(.rotulo) { color: transparent !important; text-shadow: none !important; }
 #sobre :is(input, textarea) { color: var(--tinta); }
 /* Campos ocupam exatamente as caixas cinzas do fundo (1920×1080) */
 #sobre .sobre-contato label :is(input, textarea) { position: absolute; left: 0; top: 0; width: 100% !important; height: 100% !important; margin: 0 !important; padding: 0 calc(6 * var(--k)) !important; font-size: calc(14 * var(--k)); line-height: 1.2; }
@@ -877,3 +877,15 @@ html body #sobre .sobre-chamado-contato { font-family: "Poppins", system-ui, san
 
 /* Dossiê: texto invisível levemente menor e 6px acima, alinhado às linhas do fundo */
 html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k)) !important; position: relative; top: calc(-8 * var(--k)); }
+
+/* Hover com nome: aparece abaixo da carta (destaques) e do objeto da mesa, na fonte do menu */
+#destaques .carta-destaque .nome, #mesa .objeto .nome-objeto {
+  color: var(--tinta);
+  position: absolute; left: 50%; top: calc(100% + 6 * var(--k)); transform: translateX(-50%);
+  width: auto; height: auto; overflow: visible; clip: auto; white-space: nowrap;
+  font-family: var(--fonte-menu); font-size: calc(18 * var(--k)); font-weight: 400; text-transform: lowercase;
+  color: var(--tinta); background: var(--papel, #f6efe4); padding: calc(3 * var(--k)) calc(10 * var(--k));
+  opacity: 0; pointer-events: none; transition: opacity 200ms ease;
+}
+#destaques .carta-destaque:hover .nome, #destaques .carta-destaque:focus-visible .nome,
+#mesa .objeto:hover .nome-objeto, #mesa .objeto:focus-visible .nome-objeto { opacity: 1; }
