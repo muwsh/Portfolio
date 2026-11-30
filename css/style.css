@@ -877,3 +877,6 @@ html body #sobre .sobre-chamado-contato { font-family: "Poppins", system-ui, san
 
 /* Dossiê: texto invisível levemente menor e 6px acima, alinhado às linhas do fundo */
 html body #sobre .sobre-dossie .lista-info li { font-size: calc(12.5 * var(--k)) !important; position: relative; top: calc(-8 * var(--k)); }
+
+/* Bloco mobile fica oculto no desktop */
+.versao-mobile { display: none; }
